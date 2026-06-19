@@ -1,32 +1,41 @@
 name: grocery_app
-description: A new Flutter project.
+description: A Flutter Grocery Shopping Application
 version: 1.0.0+1
-environment: 
-  sdk: '>=2.12.0 <3.0.0'
-dependencies: 
-  flutter: 
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
     sdk: flutter
+
   get: ^4.6.5
   connectivity_plus: ^2.3.6
   shared_preferences: ^2.0.15
   cached_network_image: ^3.2.1
   flutter_svg: ^0.22.0
-  dotted_border: 2.0.0+1
+  dotted_border: ^2.0.0+1
   intl: ^0.17.0
   permission_handler: ^10.0.0
   images_picker: ^1.2.11
-  url_launcher: 6.0.20
-dev_dependencies: 
-  flutter_test: 
+  url_launcher: ^6.0.20
+
+dev_dependencies:
+  flutter_test:
     sdk: flutter
-flutter: 
+
+  flutter_lints: ^2.0.0
+
+flutter:
   uses-material-design: true
-  assets: 
+
+  assets:
     - assets/
     - assets/images/
-  fonts: 
+
+  fonts:
     - family: Poppins
-      fonts: 
+      fonts:
         - asset: assets/fonts/PoppinsSemiBold.ttf
           weight: 600
         - asset: assets/fonts/PoppinsMedium.ttf
@@ -35,7 +44,8 @@ flutter:
           weight: 400
         - asset: assets/fonts/PoppinsBold.ttf
           weight: 700
+
     - family: Montserrat
-      fonts: 
+      fonts:
         - asset: assets/fonts/MontserratRegular.ttf
           weight: 400

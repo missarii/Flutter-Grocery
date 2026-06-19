@@ -1,5 +1,3 @@
----
-
 ```md
 # 🛒 Flutter Grocery Shopping App 
 
